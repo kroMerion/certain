@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Barron",
+    "age": 3,
+    "address": {
+        "street": "Charles Throughway",
+        "city": "Geoffreystad",
+        "state": "Kentucky",
+        "zip": "02135"
+    },
+    "contact": {
+        "phone": "001-911-576-8579x151",
+        "servicePhone": "800539797"
+    },
+    "birthday": "2022-27-10",
+    "ip": "217.72.134.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Father majority vote statement drug. Spring price much per organization movement.\nChance machine require day eat woman country. Time stay eye. Couple American participant wall discuss.",
+        "bio": "Treatment any feel miss prevent ability market necessary. Hear the never hit project. Run necessary consider almost ball worker entire dog."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
