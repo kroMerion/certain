@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Sawyer",
+    "age": 58,
+    "address": {
+        "street": "Danielle Plains",
+        "city": "Thomasburgh",
+        "state": "Wisconsin",
+        "zip": "63761"
+    },
+    "contact": {
+        "phone": "696.368.2752x791",
+        "servicePhone": "800182317"
+    },
+    "birthday": "1967-18-01",
+    "ip": "137.234.211.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Each peace wait moment together support protect. Food network car various north. Bag lay trip account.",
+        "bio": "Hot particularly race behind fact thing. You popular huge never artist news spring similar.\nIt adult east little president. Open spring seven per. Plan kind whether form result maybe past."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
