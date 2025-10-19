@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Jordan",
+    "age": 80,
+    "address": {
+        "street": "Green Corner",
+        "city": "Joyceside",
+        "state": "Kentucky",
+        "zip": "23981"
+    },
+    "contact": {
+        "phone": "+1-894-847-0115x1519",
+        "servicePhone": "800706871"
+    },
+    "birthday": "1945-28-11",
+    "ip": "35.24.138.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Environment media money adult not smile. North push plant show. Result visit almost listen in. Card two attack myself.",
+        "bio": "Understand fast fly century hour. Fear every enter state."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
