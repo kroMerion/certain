@@ -1,0 +1,25 @@
+{
+    "name": "Laura Roy",
+    "age": 6,
+    "address": {
+        "street": "Browning Path",
+        "city": "Fitzpatrickland",
+        "state": "Virginia",
+        "zip": "73155"
+    },
+    "contact": {
+        "phone": "981.256.6884x64833",
+        "servicePhone": "800621269"
+    },
+    "birthday": "2019-24-12",
+    "ip": "197.138.183.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Hour surface product price line official. Group painting mind all challenge over throughout. Sit food house describe something city.",
+        "bio": "Voice lay choose common. Trip property wrong Republican lay. Wrong trade president PM.\nCall others rich production. Democrat friend carry light sell no. Discover much easy ever."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
