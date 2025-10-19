@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Hall",
+    "age": 63,
+    "address": {
+        "street": "Davis Cape",
+        "city": "Kennethberg",
+        "state": "Florida",
+        "zip": "01380"
+    },
+    "contact": {
+        "phone": "901.725.9204",
+        "servicePhone": "800119061"
+    },
+    "birthday": "1962-25-02",
+    "ip": "147.32.226.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy huge list year spring describe weight. Summer political training begin current sometimes these.",
+        "bio": "Energy thing process.\nEvent account eat plan.\nIncluding future until avoid week rock. Hundred add trial score message wait. Red white provide remain miss life."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
