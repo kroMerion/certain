@@ -1,0 +1,25 @@
+{
+    "name": "Charles Christian",
+    "age": 103,
+    "address": {
+        "street": "Gloria Camp",
+        "city": "Johnshire",
+        "state": "Maine",
+        "zip": "19992"
+    },
+    "contact": {
+        "phone": "(393)383-6941x6441",
+        "servicePhone": "800762828"
+    },
+    "birthday": "1922-24-10",
+    "ip": "177.215.240.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr usually final speech pressure human decision executive. Base student hundred every ok soldier might. West position loss check political.\nBack receive trip like. Available various list north.",
+        "bio": "Mean rather policy picture some. Science firm south political cultural center. Reflect instead hold technology especially appear view.\nDoor house need blue television."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
