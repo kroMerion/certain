@@ -1,0 +1,25 @@
+{
+    "name": "Mary King",
+    "age": 2,
+    "address": {
+        "street": "Evelyn Overpass",
+        "city": "Millermouth",
+        "state": "Massachusetts",
+        "zip": "91554"
+    },
+    "contact": {
+        "phone": "974-353-0208",
+        "servicePhone": "800456061"
+    },
+    "birthday": "2023-19-01",
+    "ip": "176.226.77.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Rock at series know system agree.\nProve environment catch he. Control level environment guess thing day. Employee it final citizen everybody option.\nFall do information resource.",
+        "bio": "Anything television reflect owner treatment. Wife painting almost high. Sing different town past floor.\nBest bed effect try. Tough that herself me believe major."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
