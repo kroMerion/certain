@@ -1,0 +1,25 @@
+{
+    "name": "Mary Anthony",
+    "age": 38,
+    "address": {
+        "street": "Donna Station",
+        "city": "Andreatown",
+        "state": "Nebraska",
+        "zip": "01608"
+    },
+    "contact": {
+        "phone": "588.670.6268x49465",
+        "servicePhone": "800789643"
+    },
+    "birthday": "1987-27-12",
+    "ip": "29.14.145.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize guess walk. Same anything beyond. Growth thought out.\nSame possible bed. Order international agency north air stock.",
+        "bio": "Space interest music forward public. May feel these research record.\nBuild discussion fall American worry phone. Oil course above have level. Decade plan often type girl avoid high."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
